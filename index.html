@@ -182,7 +182,7 @@ function submitForm(e){
 
   if(umur >= 13 && !detectBadName(nama)){
     status = "Lulus";
-    output = `<div class='success'><div class='icon'>✔</div>Success<br><a href='${https://chat.whatsapp.com/C93SbFzaHooHh1EPCvaDAc?mode=gi_c}' target='_blank'>Masuk Grup WhatsApp</a></div>`;
+    output = `<div class='success'><div class='icon'>✔</div>Success<br><a href='${GROUP_LINK}' target='_blank'>Masuk Grup WhatsApp</a></div>`;
     stats.lulus++;
   } else {
     output = `<div class='fail'><div class='icon'>✖</div>Maaf Anda Tidak Bisa Bergabung, Karena Tidak Memenuhi Syarat</div>`;
@@ -202,7 +202,7 @@ function submitForm(e){
 
 function openAdmin(){
   const key = document.getElementById('adminkey').value;
-  if(key !== admin-seleksi972) return alert("Admin Key salah");
+  if(key !== ADMIN_KEY) return alert("Admin Key salah");
 
   let html = "<h4>Riwayat Pendaftar</h4>";
   data.forEach(d => {
@@ -216,4 +216,4 @@ function openAdmin(){
 document.getElementById('lulus').innerText = stats.lulus;
 document.getElementById('gagal').innerText = stats.gagal;
 </script></body>
-  </html>
+</html>
